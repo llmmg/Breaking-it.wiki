@@ -50,5 +50,10 @@ https://github.com/JorenSix/TarsosDSP/blob/master/license.txt
 * **Licence** Apache License https://github.com/bewantbe/audio-analyzer-for-android/blob/master/LICENSE
 * **Utilisable?** Oui car propose des features intéressantes: https://github.com/bewantbe/audio-analyzer-for-android
 
+#Conclusion
+
+Après plusieurs comparaisons et recherches, l’utilisation de TarsosDSP est favorable due à la possibilité d’éxtraire directement les harmoniques.
+https://0110.be/posts/TarsosDSP_Spectral_Peak_extraction 
+
 **Reste encore à verifier les performances de cette application sur android
 Comprendre la fonction genTone**
