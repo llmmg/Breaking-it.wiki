@@ -1,0 +1,4 @@
+Il s'agit de développer une application iOS ou Androïd qui permette de briser un verre en cristal en émettant un signal correspondant à la fréquence de résonance de ce verre.
+L'application devra commencer par déterminer cette fréquence (enregistrement du son produit par le verre et analyse fréquentielle), puis générer un signal de cette même fréquence. Si le signal est suffisamment amplifié et orienté en direction du verre, celui-ci entrera en résonance et finira par exploser.
+Ce projet est une opportunité de prendre en main les outils de développement mobile et de s'initier aux algorithmes de traitement du son.
+Les aspects algorithmiques du projets pourront être grandement facilités par l'utilisation d'une bibliothèque appropriée, telle que [libpd](http://libpd.cc/about/)
