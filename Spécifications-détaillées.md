@@ -20,6 +20,8 @@ Pour trouver les harmoniques, il faut effectuer une analyse spectrale(représent
 
 L'algorithme Fast Fourier Transform (FFT) permet de trouver le spectre. [FFT](https://en.wikipedia.org/wiki/Fast_Fourier_transform)
 
+Selon la puissance du son enregistrer, l'harmonique peut changer. de légères variations peuvent aussi apparaître lors de l'enregistrement (+-5hz). Il faudra donc trier/filter les résultats obtenus pour obtenir une (ou plusieurs) fréquences d'harmoniques optimales.
+
 Donc une fois les harmoniques extraites, il ne reste plus qu'a choisir une fréquence et de jouer un son sinusoïdal avec cette fréquence.
 
 ###Jouer un son sinusoïdale
