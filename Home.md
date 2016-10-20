@@ -16,3 +16,7 @@
 
 ##Maquette
 [Maquette](https://github.com/llmmg/Breaking-it/wiki/Maquette)
+
+##Choix sur le fonctionnement de l'application
+
+[Choix](https://github.com/llmmg/Breaking-it/wiki/Choix-de-d%C3%A9veloppement-et-de-fonctionnalit%C3%A9s-de-l'application)
