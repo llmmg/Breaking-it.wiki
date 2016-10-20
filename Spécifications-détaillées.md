@@ -10,6 +10,8 @@
 Lors de l'appuis par l'utilisateur sur le bouton enregistrer, le micro de l'appareil enregistre pendant un certain temps.
 Cette séquence audio est analysé (FFT).
 
+![image](https://cloud.githubusercontent.com/assets/8112584/19549001/ecf8852e-96a1-11e6-8608-7929dae8ebd8.png)
+
 ###Harmoniques
 
 Pour trouver les harmoniques, il faut éffectuer une analyse spectrale(représentation fréquentielle du signal de notre échantillon qui à été décomposé en somme de sinus), ce qui nous donne le spectre de l'échantillon sonore. Les harmoniques se distingues alors par leurs amplitudes, plus élevées que le reste des échantillons du spectre.
