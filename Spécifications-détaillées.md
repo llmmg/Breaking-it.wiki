@@ -14,10 +14,11 @@ Cette séquence audio est analysé (FFT).
 
 Pour trouver les harmoniques, il faut effectuer une analyse spectrale(représentation fréquentielle du signal de notre échantillon qui à été décomposé en somme de sinus), ce qui nous donne le spectre de l'échantillon sonore. Les harmoniques se distingues alors par leurs amplitudes, plus élevées que le reste des échantillons du spectre.
 
+> ![fourier-transform-time-frequency-domain](https://cloud.githubusercontent.com/assets/8112584/19549025/1262e642-96a2-11e6-91c5-dc313e9ca470.gif)
+ _Source: [Superpowered](http://superpowered.com/apple-vdsp-fft-outperformed-by-superpowered-fft-for-ios)_
+
+
 L'algorithme Fast Fourier Transform (FFT) permet de trouver le spectre. [FFT](https://en.wikipedia.org/wiki/Fast_Fourier_transform)
-
-![fourier-transform-time-frequency-domain](https://cloud.githubusercontent.com/assets/8112584/19549025/1262e642-96a2-11e6-91c5-dc313e9ca470.gif)
-
 
 Donc une fois les harmoniques extraites, il ne reste plus qu'a choisir une fréquence et de jouer un son sinusoïdal avec cette fréquence.
 
