@@ -10,7 +10,7 @@
 Lors de l'appuis par l'utilisateur sur le bouton enregistrer, le micro de l'appareil enregistre pendant un certain temps.
 Cette séquence audio est analysé (FFT).
 
-![image](https://cloud.githubusercontent.com/assets/8112584/19549001/ecf8852e-96a1-11e6-8608-7929dae8ebd8.png)
+![fourier-transform-time-frequency-domain](https://cloud.githubusercontent.com/assets/8112584/19549025/1262e642-96a2-11e6-91c5-dc313e9ca470.gif)
 
 ###Harmoniques
 
