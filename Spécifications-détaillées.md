@@ -10,11 +10,14 @@
 Lors de l'appuis par l'utilisateur sur le bouton enregistrer, le micro de l'appareil enregistre pendant un certain temps.
 Cette séquence audio est analysé (FFT).
 
-![fourier-transform-time-frequency-domain](https://cloud.githubusercontent.com/assets/8112584/19549025/1262e642-96a2-11e6-91c5-dc313e9ca470.gif)
-
 ###Harmoniques
 
-Pour trouver les harmoniques, il faut éffectuer une analyse spectrale(représentation fréquentielle du signal de notre échantillon qui à été décomposé en somme de sinus), ce qui nous donne le spectre de l'échantillon sonore. Les harmoniques se distingues alors par leurs amplitudes, plus élevées que le reste des échantillons du spectre.
+Pour trouver les harmoniques, il faut effectuer une analyse spectrale(représentation fréquentielle du signal de notre échantillon qui à été décomposé en somme de sinus), ce qui nous donne le spectre de l'échantillon sonore. Les harmoniques se distingues alors par leurs amplitudes, plus élevées que le reste des échantillons du spectre.
+
+L'algorithme Fast Fourier Transform (FFT) permet de trouver le spectre. [FFT](https://en.wikipedia.org/wiki/Fast_Fourier_transform)
+
+![fourier-transform-time-frequency-domain](https://cloud.githubusercontent.com/assets/8112584/19549025/1262e642-96a2-11e6-91c5-dc313e9ca470.gif)
+
 
 Donc une fois les harmoniques extraites, il ne reste plus qu'a choisir une fréquence et de jouer un son sinusoïdal avec cette fréquence.
 
